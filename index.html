@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LoveChat ❤️</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffe4ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.login {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 20px #e7a4bb;
+}
+h1 { color: #e91e63; }
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+button {
+  background: #e91e63;
+  color: white;
+  border: 0;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div class="login">
+  <h1>❤️ LoveChat ❤️</h1>
+  <p>Saymon & Eshita</p>
+  <input id="username" placeholder="Username">
+  <input id="password" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p id="message"></p>
+</div>
+
+<script>
+function login() {
+  document.getElementById("message").textContent =
+    "লগইন ব্যবস্থা এখনো তৈরি হচ্ছে ❤️";
+}
+</script>
+</body>
+</html>
